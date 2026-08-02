@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EjakNian — Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="description" content="EjakNian — Full-stack developer portfolio. Building modern web experiences with clean code and creative solutions." />
+  <meta name="keywords" content="developer, portfolio, full-stack, web developer, programmer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ======== LOADER ======== -->
+  <div class="loader-overlay" id="loader-overlay">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>
+        <span class="loader-name">EjakNian</span>
+        <span class="loader-bracket"> /&gt;</span>
+      </div>
+      <div class="loader-bar-track">
+        <div class="loader-bar-fill" id="loader-bar"></div>
+      </div>
+      <p class="loader-text">Loading awesome stuff<span class="loader-dots" id="loader-dots"></span></p>
+    </div>
+  </div>
+
+  <!-- ======== PARTICLES CANVAS ======== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>EjakNian<span class="logo-bracket"> /&gt;</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero" class="nav-link active" data-en="Home" data-id="Beranda">Home</a></li>
+      <li><a href="#skills" class="nav-link" data-en="Skills" data-id="Keahlian">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-en="Projects" data-id="Proyek">Projects</a></li>
+      <li><a href="#products" class="nav-link" data-en="Products" data-id="Produk">Products</a></li>
+      <li><a href="#testimonials" class="nav-link" data-en="Testimonials" data-id="Testimoni">Testimonials</a></li>
+      <li><a href="#contact" class="nav-link" data-en="Contact" data-id="Kontak">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="lang-toggle" aria-label="Toggle language">
+        <span class="lang-label" id="lang-label">EN</span>
+      </button>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== HERO ======== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-greeting">
+        <span class="greeting-line"></span>
+        <span class="greeting-text" data-en="Hello, I'm" data-id="Halo, saya">Hello, I'm</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-text">EjakNian</span>
+        <span class="name-cursor">_</span>
+      </h1>
+      <div class="hero-typing-wrapper">
+        <span class="hero-typing-prefix">&gt;&nbsp;</span>
+        <span class="hero-typing" id="hero-typing"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-desc" data-en="I craft pixel-perfect interfaces and robust back-end systems. Passionate about turning ideas into elegant, scalable digital experiences." data-id="Saya membangun antarmuka yang sempurna dan sistem back-end yang kuat. Bersemangat mengubah ide menjadi pengalaman digital yang elegan dan skalabel.">
+        I craft pixel-perfect interfaces and robust back-end systems. Passionate about turning ideas into elegant, scalable digital experiences.
+      </p>
+      <div class="hero-cta">
+        <a href="#skills" class="btn btn-primary" data-en="Explore Skills" data-id="Lihat Keahlian">
+          <span>Explore Skills</span>
+          <i class="fas fa-arrow-down"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline" data-en="Get In Touch" data-id="Hubungi Saya">
+          <span>Get In Touch</span>
+          <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label" data-en="Years Exp." data-id="Tahun Pengalaman">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+          <span class="stat-label" data-en="Projects" data-id="Proyek">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+          <span class="stat-label" data-en="Happy Clients" data-id="Klien Puas">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-window">
+        <div class="code-header">
+          <div class="code-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="code-title">ejaknian.js</span>
+        </div>
+        <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">"EjakNian"</span>,
+  <span class="code-prop">role</span>: <span class="code-string">"Full-Stack Dev"</span>,
+  <span class="code-prop">skills</span>: [
+    <span class="code-string">"JavaScript"</span>,
+    <span class="code-string">"Python"</span>,
+    <span class="code-string">"React"</span>,
+    <span class="code-string">"Node.js"</span>
+  ],
+  <span class="code-prop">passion</span>: <span class="code-string">"Building cool stuff"</span>,
+  <span class="code-method">sayHi</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">`Hey! Let's build 🚀`</span>;
+  }
+};</code></pre>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span data-en="Scroll down" data-id="Gulir ke bawah">Scroll down</span>
+    </div>
+  </section>
+
+  <!-- ======== SKILLS ======== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="What I Do" data-id="Yang Saya Lakukan">What I Do</span>
+        <h2 class="section-title" data-en="Skills & Expertise" data-id="Keahlian & Kemampuan">Skills & Expertise</h2>
+        <p class="section-desc" data-en="Technologies and tools I use to bring ideas to life" data-id="Teknologi dan tools yang saya gunakan untuk mewujudkan ide">Technologies and tools I use to bring ideas to life</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-js-square"></i>
+          </div>
+          <h3 class="skill-name">JavaScript</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="92"></div>
+          </div>
+          <span class="skill-percent">92%</span>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-react"></i>
+          </div>
+          <h3 class="skill-name">React</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="88"></div>
+          </div>
+          <span class="skill-percent">88%</span>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-html5"></i>
+          </div>
+          <h3 class="skill-name">HTML / CSS</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="95"></div>
+          </div>
+          <span class="skill-percent">95%</span>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-node-js"></i>
+          </div>
+          <h3 class="skill-name">Node.js</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="85"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-python"></i>
+          </div>
+          <h3 class="skill-name">Python</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3 class="skill-name">Databases</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="82"></div>
+          </div>
+          <span class="skill-percent">82%</span>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <h3 class="skill-name">Git</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="90"></div>
+          </div>
+          <span class="skill-percent">90%</span>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-docker"></i>
+          </div>
+          <h3 class="skill-name">Docker</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="75"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <div class="skill-card" data-reveal>
+          <div class="skill-icon-wrapper">
+            <i class="fab fa-figma"></i>
+          </div>
+          <h3 class="skill-name">Figma</h3>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-percent="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PROJECTS ======== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Portfolio" data-id="Karya">Portfolio</span>
+        <h2 class="section-title" data-en="Projects I've Built" data-id="Proyek yang Saya Bangun">Projects I've Built</h2>
+        <p class="section-desc" data-en="A selection of websites and web apps I've designed and developed" data-id="Kumpulan website dan web app yang telah saya desain dan bangun">A selection of websites and web apps I've designed and developed</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-reveal>
+          <div class="project-thumb">
+            <img src="assets/arsip-disdukcapil.png" alt="Arsip Disdukcapil">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Arsip Disdukcapil</h3>
+            <p class="project-desc">Sistem arsip digital untuk surat dan nota dinas Dinas Dukcapil Sumsel.</p>
+            <div class="project-tags">
+              <span class="project-tag">Web App</span>
+              <span class="project-tag">PHP</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+            <a href="https://arsipdisdukcapil.layananku.my.id/" class="project-link" target="_blank" rel="noopener" data-en="View Project" data-id="Lihat Proyek">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-reveal>
+          <div class="project-thumb">
+            <img src="assets/laporan-bidang-capil.png" alt="Laporan Bidang Capil">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Laporan Bidang Capil</h3>
+            <p class="project-desc">Portal pelaporan data mingguan bidang kependudukan &amp; catatan sipil.</p>
+            <div class="project-tags">
+              <span class="project-tag">Web</span>
+              <span class="project-tag">Dashboard</span>
+              <span class="project-tag">PHP</span>
+            </div>
+            <a href="https://laporanbidangcapil.layananku.my.id/" class="project-link" target="_blank" rel="noopener" data-en="View Project" data-id="Lihat Proyek">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-reveal>
+          <div class="project-thumb">
+            <img src="assets/disdukcapil-prov-sumsel.png" alt="Disdukcapil Prov Sumsel">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Disdukcapil Prov Sumsel</h3>
+            <p class="project-desc">Website profil &amp; layanan Dinas Dukcapil Provinsi Sumatera Selatan.</p>
+            <div class="project-tags">
+              <span class="project-tag">Web</span>
+              <span class="project-tag">CMS</span>
+            </div>
+            <a href="https://disdukcapilprovsumsel.layananku.my.id/" class="project-link" target="_blank" rel="noopener" data-en="View Project" data-id="Lihat Proyek">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card" data-reveal>
+          <div class="project-thumb">
+            <img src="assets/nota-dinas-capil.png" alt="Nota Dinas Capil">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Nota Dinas Capil</h3>
+            <p class="project-desc">Aplikasi pembuatan &amp; manajemen nota dinas untuk internal Dukcapil.</p>
+            <div class="project-tags">
+              <span class="project-tag">Web App</span>
+              <span class="project-tag">PHP</span>
+            </div>
+            <a href="https://notadinascapil.layananku.my.id/" class="project-link" target="_blank" rel="noopener" data-en="View Project" data-id="Lihat Proyek">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card" data-reveal>
+          <div class="project-thumb">
+            <img src="assets/store-layananku.png" alt="Store Layananku">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Store Layananku</h3>
+            <p class="project-desc">Toko online produk digital: akun premium &amp; layanan digital.</p>
+            <div class="project-tags">
+              <span class="project-tag">E-Commerce</span>
+              <span class="project-tag">PHP</span>
+            </div>
+            <a href="https://store.layananku.my.id/" class="project-link" target="_blank" rel="noopener" data-en="View Project" data-id="Lihat Proyek">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card" data-reveal>
+          <div class="project-thumb">
+            <img src="assets/promaker-cv.png" alt="Promaker CV">
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">Promaker CV</h3>
+            <p class="project-desc">Generator CV online untuk membuat curriculum vitae profesional.</p>
+            <div class="project-tags">
+              <span class="project-tag">SaaS</span>
+              <span class="project-tag">Web App</span>
+            </div>
+            <a href="https://promakercv.layananku.my.id/" class="project-link" target="_blank" rel="noopener" data-en="View Project" data-id="Lihat Proyek">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PRODUCTS ======== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Store" data-id="Toko">Store</span>
+        <h2 class="section-title" data-en="Premium Products" data-id="Produk Premium">Premium Products</h2>
+        <p class="section-desc" data-en="Trusted premium accounts at affordable prices, ready to use instantly" data-id="Akun premium terpercaya dengan harga terjangkau, siap pakai langsung">Trusted premium accounts at affordable prices, ready to use instantly</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1: CapCut Pro -->
+        <div class="product-card" data-reveal>
+          <div class="product-badge" data-en="Best Seller" data-id="Terlaris">Best Seller</div>
+          <div class="product-icon-wrap capcut">
+            <i class="fas fa-film"></i>
+          </div>
+          <h3 class="product-name">CapCut Pro</h3>
+          <p class="product-desc" data-en="Private premium CapCut Pro account, active period per variant. Login via email + password." data-id="Akun CapCut Pro private premium, masa aktif sesuai varian. Login via email + password.">Akun CapCut Pro private premium, masa aktif sesuai varian. Login via email + password.</p>
+          <div class="product-price">
+            <span class="price-currency">Rp</span>
+            <span class="price-amount">45.000</span>
+          </div>
+          <button class="btn btn-product" data-product="CapCut Pro" data-price="Rp 45.000" data-en="Order Now" data-id="Pesan Sekarang">
+            <span>Pesan Sekarang</span>
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+        </div>
+
+        <!-- Product 2: Canva Pro -->
+        <div class="product-card" data-reveal>
+          <div class="product-badge hot" data-en="Cheapest" data-id="Termurah">Termurah</div>
+          <div class="product-icon-wrap canva">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3 class="product-name">Canva Pro</h3>
+          <p class="product-desc" data-en="Full-featured Canva Premium account. Active period per variant." data-id="Akun Canva Premium full fitur. Masa aktif sesuai varian.">Akun Canva Premium full fitur. Masa aktif sesuai varian.</p>
+          <div class="product-price">
+            <span class="price-currency">Rp</span>
+            <span class="price-amount">25.000</span>
+          </div>
+          <button class="btn btn-product" data-product="Canva Pro" data-price="Rp 25.000" data-en="Order Now" data-id="Pesan Sekarang">
+            <span>Pesan Sekarang</span>
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+        </div>
+
+        <!-- Product 3: Google Gemini AI -->
+        <div class="product-card" data-reveal>
+          <div class="product-badge new" data-en="New" data-id="Baru">Baru</div>
+          <div class="product-icon-wrap gemini">
+            <i class="fas fa-robot"></i>
+          </div>
+          <h3 class="product-name">Google Gemini AI</h3>
+          <p class="product-desc" data-en="Ready-to-use Gemini PRO Head account." data-id="Akun Gemini PRO Head siap pakai.">Akun Gemini PRO Head siap pakai.</p>
+          <div class="product-price">
+            <span class="price-currency">Rp</span>
+            <span class="price-amount">50.000</span>
+          </div>
+          <button class="btn btn-product" data-product="Google Gemini AI" data-price="Rp 50.000" data-en="Order Now" data-id="Pesan Sekarang">
+            <span>Pesan Sekarang</span>
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+        </div>
+
+        <!-- Product 4: ChatGPT Plus -->
+        <div class="product-card" data-reveal>
+          <div class="product-badge popular" data-en="Popular" data-id="Populer">Populer</div>
+          <div class="product-icon-wrap chatgpt">
+            <i class="fas fa-brain"></i>
+          </div>
+          <h3 class="product-name">ChatGPT Plus</h3>
+          <p class="product-desc" data-en="Ready-to-use ChatGPT Plus account, full features. Login via email & password." data-id="Akun ChatGPT Plus siap pakai, full fitur. Login via email & password.">Akun ChatGPT Plus siap pakai, full fitur. Login via email & password.</p>
+          <div class="product-price">
+            <span class="price-currency">Rp</span>
+            <span class="price-amount">50.000</span>
+          </div>
+          <button class="btn btn-product" data-product="ChatGPT Plus" data-price="Rp 50.000" data-en="Order Now" data-id="Pesan Sekarang">
+            <span>Pesan Sekarang</span>
+            <i class="fas fa-shopping-cart"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== TESTIMONIALS ======== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Reviews" data-id="Ulasan">Reviews</span>
+        <h2 class="section-title" data-en="What People Say" data-id="Apa Kata Mereka">What People Say</h2>
+        <p class="section-desc" data-en="Feedback from clients and colleagues I've had the pleasure to work with" data-id="Masukan dari klien dan rekan yang pernah bekerja bersama saya">Feedback from clients and colleagues I've had the pleasure to work with</p>
+      </div>
+
+      <div class="testimonials-slider">
+      <div class="testimonials-track" id="testimonials-track">
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text" data-en="EjakNian delivered an exceptional web app that exceeded our expectations. Clean code, fast delivery, and incredible attention to detail. Highly recommended!" data-id="EjakNian memberikan web app luar biasa yang melampaui ekspektasi kami. Kode bersih, pengiriman cepat, dan perhatian luar biasa pada detail. Sangat direkomendasikan!">"EjakNian delivered an exceptional web app that exceeded our expectations. Clean code, fast delivery, and incredible attention to detail. Highly recommended!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <span>SA</span>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Sarah Anderson</h4>
+              <span class="author-role" data-en="CEO, TechVenture" data-id="CEO, TechVenture">CEO, TechVenture</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text" data-en="Working with EjakNian was a game changer. The frontend was stunning and the backend performance was rock solid. Will definitely collaborate again!" data-id="Bekerja dengan EjakNian benar-benar mengubah segalanya. Frontend-nya menakjubkan dan performa backend-nya sangat solid. Pasti akan kolaborasi lagi!">"Working with EjakNian was a game changer. The frontend was stunning and the backend performance was rock solid. Will definitely collaborate again!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <span>MR</span>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Michael Reeves</h4>
+              <span class="author-role" data-en="CTO, CloudSync" data-id="CTO, CloudSync">CTO, CloudSync</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testimonial-text" data-en="Super talented developer with great communication skills. EjakNian understood our vision perfectly and turned it into a beautiful, functional product." data-id="Developer super berbakat dengan kemampuan komunikasi yang hebat. EjakNian memahami visi kami dengan sempurna dan mengubahnya menjadi produk yang indah dan fungsional.">"Super talented developer with great communication skills. EjakNian understood our vision perfectly and turned it into a beautiful, functional product."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <span>LW</span>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Lisa Wong</h4>
+              <span class="author-role" data-en="Product Manager, PixelLab" data-id="Product Manager, PixelLab">Product Manager, PixelLab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text" data-en="EjakNian built our entire e-commerce platform from scratch. The performance is blazing fast and the UI is absolutely gorgeous. Best developer I've ever worked with!" data-id="EjakNian membangun seluruh platform e-commerce kami dari nol. Performanya sangat cepat dan UI-nya benar-benar menakjubkan. Developer terbaik yang pernah saya ajak bekerja!">"EjakNian built our entire e-commerce platform from scratch. The performance is blazing fast and the UI is absolutely gorgeous. Best developer I've ever worked with!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <span>RJ</span>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Ryan Johnson</h4>
+              <span class="author-role" data-en="Founder, ShopWave" data-id="Founder, ShopWave">Founder, ShopWave</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text" data-en="Incredible attention to detail and always delivers on time. EjakNian transformed our outdated website into a modern, responsive masterpiece. Couldn't be happier!" data-id="Perhatian yang luar biasa pada detail dan selalu tepat waktu. EjakNian mengubah website lama kami menjadi mahakarya modern dan responsif. Sangat puas!">"Incredible attention to detail and always delivers on time. EjakNian transformed our outdated website into a modern, responsive masterpiece. Couldn't be happier!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <span>AN</span>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Ayu Nirmala</h4>
+              <span class="author-role" data-en="Marketing Director, Nusantara Digital" data-id="Direktur Marketing, Nusantara Digital">Marketing Director, Nusantara Digital</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testimonial-text" data-en="We hired EjakNian for our mobile app's API and dashboard. Communication was seamless, the code was clean, and the project was delivered ahead of schedule. A true professional!" data-id="Kami mempekerjakan EjakNian untuk API dan dashboard aplikasi mobile kami. Komunikasinya lancar, kodenya bersih, dan proyek selesai lebih cepat dari jadwal. Profesional sejati!">"We hired EjakNian for our mobile app's API and dashboard. Communication was seamless, the code was clean, and the project was delivered ahead of schedule. A true professional!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <span>DK</span>
+            </div>
+            <div class="author-info">
+              <h4 class="author-name">Daniel Kim</h4>
+              <span class="author-role" data-en="Lead Engineer, AppForge" data-id="Lead Engineer, AppForge">Lead Engineer, AppForge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="testimonials-nav">
+        <button class="testi-nav-btn" id="testi-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+        <div class="testi-dots" id="testi-dots"></div>
+        <button class="testi-nav-btn" id="testi-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CONTACT / SOCIAL ======== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-en="Let's Connect" data-id="Mari Terhubung">Let's Connect</span>
+        <h2 class="section-title" data-en="Get In Touch" data-id="Hubungi Saya">Get In Touch</h2>
+        <p class="section-desc" data-en="Have a project in mind? Let's talk about it. Find me on social media or send me a message." data-id="Punya proyek dalam pikiran? Mari kita bicarakan. Temukan saya di media sosial atau kirim pesan.">Have a project in mind? Let's talk about it. Find me on social media or send me a message.</p>
+      </div>
+
+      <div class="contact-content">
+        <div class="social-grid">
+          <a href="https://github.com/ejaknian88" target="_blank" rel="noopener" class="social-card" data-reveal>
+            <div class="social-icon-wrap github">
+              <i class="fab fa-github"></i>
+            </div>
+            <span class="social-name">GitHub</span>
+            <span class="social-handle">@ejaknian88</span>
+          </a>
+          <a href="https://www.facebook.com/ejak.nian" target="_blank" rel="noopener" class="social-card" data-reveal>
+            <div class="social-icon-wrap facebook">
+              <i class="fab fa-facebook-f"></i>
+            </div>
+            <span class="social-name">Facebook</span>
+            <span class="social-handle">ejak.nian</span>
+          </a>
+          <a href="https://x.com/ejaknian" target="_blank" rel="noopener" class="social-card" data-reveal>
+            <div class="social-icon-wrap twitter">
+              <i class="fab fa-x-twitter"></i>
+            </div>
+            <span class="social-name">X / Twitter</span>
+            <span class="social-handle">@ejaknian</span>
+          </a>
+          <a href="https://www.instagram.com/ejaknian" target="_blank" rel="noopener" class="social-card" data-reveal>
+            <div class="social-icon-wrap instagram">
+              <i class="fab fa-instagram"></i>
+            </div>
+            <span class="social-name">Instagram</span>
+            <span class="social-handle">@ejaknian</span>
+          </a>
+          <a href="mailto:ejaknian@palembangcyber.or.id" class="social-card" data-reveal>
+            <div class="social-icon-wrap email">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <span class="social-name">Email</span>
+            <span class="social-handle">ejaknian@palembangcyber.or.id</span>
+          </a>
+          <a href="https://discord.com" target="_blank" rel="noopener" class="social-card" data-reveal>
+            <div class="social-icon-wrap discord">
+              <i class="fab fa-discord"></i>
+            </div>
+            <span class="social-name">Discord</span>
+            <span class="social-handle">ejaknian88</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>EjakNian<span class="logo-bracket"> /&gt;</span>
+        </a>
+        <p class="footer-text" data-en="Designed & built with 💜 by EjakNian" data-id="Didesain & dibangun dengan 💜 oleh EjakNian">Designed & built with 💜 by EjakNian</p>
+        <p class="footer-copy">&copy; 2026 EjakNian. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======== BACK TO TOP ======== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ======== ORDER MODAL ======== -->
+  <div class="modal-overlay" id="order-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-icon">
+          <i class="fas fa-shopping-bag"></i>
+        </div>
+        <h3 class="modal-title" data-en="Order" data-id="Pesan">Pesan</h3>
+        <p class="modal-product-name" id="modal-product-name"></p>
+        <div class="modal-price" id="modal-price"></div>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-info" data-en="Click the button below to confirm your order via WhatsApp:" data-id="Klik tombol di bawah untuk konfirmasi pesanan via WhatsApp:">Klik tombol di bawah untuk konfirmasi pesanan via WhatsApp:</p>
+
+        <a href="#" class="btn btn-whatsapp" id="btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          <span data-en="Confirm via WhatsApp" data-id="Konfirmasi via WhatsApp">Konfirmasi via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
